@@ -3,7 +3,9 @@
   &nbsp;homebrew-tap
 </h1>
 
-Homebrew tap for [Biscuit](https://github.com/oxmonty/biscuit).
+Homebrew tap for [oxmonty](https://github.com/oxmonty) projects.
+
+## [Biscuit](https://github.com/oxmonty/biscuit)
 
 ```sh
 brew install oxmonty/tap/biscuit-cli
