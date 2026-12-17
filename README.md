@@ -12,3 +12,5 @@ brew install oxmonty/tap/biscuit-cli
 # or the preview release
 brew install oxmonty/tap/biscuit-cli@next
 ```
+
+more to come...
